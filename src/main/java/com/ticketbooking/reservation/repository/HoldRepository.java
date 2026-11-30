@@ -1,9 +1,23 @@
+
 package com.ticketbooking.reservation.repository;
 
 import com.ticketbooking.reservation.entity.Hold;
 import org.springframework.data.jpa.repository.JpaRepository;
 
+import java.time.Instant;
+import java.util.Optional;
 import java.util.UUID;
 
 public interface HoldRepository extends JpaRepository<Hold, UUID> {
+
+    boolean existsBySeat_IdAndStatusAndExpiresAtAfter(
+            Long seatId,
+            String status,
+            Instant currentTime
+    );
+
+    Optional<Hold> findBySeat_IdAndStatus(
+            Long seatId,
+            String status
+    );
 }
