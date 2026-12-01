@@ -1935,3 +1935,24 @@ WARNING: Unmatched cancel notification for request id 2902
 2026.12.01 19:11:40 INFO  no build target found for c:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
 2026.12.01 19:11:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
 2026.12.01 19:11:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+Dec 01, 2026 7:11:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2912
+2026.12.01 19:11:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:30 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:44 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java
+2026.12.01 19:15:45 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/test/java/com/ticketbooking/reservation/ConcurrentIdempotencyIntegrationTest.java. Output:
+
+2026.12.01 19:15:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:48 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:49 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java
+2026.12.01 19:15:49 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentIdempotencyIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:15:49 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/test/java/com/ticketbooking/reservation/ConcurrentIdempotencyIntegrationTest.java. Output:
+
