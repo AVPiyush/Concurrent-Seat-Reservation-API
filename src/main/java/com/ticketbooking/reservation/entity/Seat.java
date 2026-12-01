@@ -33,6 +33,20 @@ public class Seat {
     protected Seat() {
     }
 
+    public Seat(
+            Event event,
+            String seatLabel,
+            String section,
+            String rowLabel,
+            Integer seatNumber) {
+        this.event = event;
+        this.seatLabel = seatLabel;
+        this.section = section;
+        this.rowLabel = rowLabel;
+        this.seatNumber = seatNumber;
+        this.active = true;
+    }
+
     public Long getId() {
         return id;
     }

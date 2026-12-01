@@ -36,6 +36,21 @@ public class Event {
     protected Event() {
     }
 
+    public Event(
+            String name,
+            String venue,
+            Instant startsAt,
+            Instant salesOpenAt,
+            Instant salesCloseAt) {
+        this.name = name;
+        this.venue = venue;
+        this.startsAt = startsAt;
+        this.salesOpenAt = salesOpenAt;
+        this.salesCloseAt = salesCloseAt;
+        this.status = "DRAFT";
+        this.createdAt = Instant.now();
+    }
+
     public Long getId() {
         return id;
     }

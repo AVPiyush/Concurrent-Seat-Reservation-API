@@ -16,4 +16,7 @@ public interface SeatRepository extends JpaRepository<Seat, Long> {
     @Query("SELECT s FROM Seat s WHERE s.id = :seatId")
     Optional<Seat> findByIdForUpdate(@Param("seatId") Long seatId);
     List<Seat> findByEvent_IdAndActiveTrue(Long eventId);
+    long countByEvent_Id(Long eventId);
+    List<Seat> findByEvent_Id(Long eventId);
+    long countByActiveTrue();
 }

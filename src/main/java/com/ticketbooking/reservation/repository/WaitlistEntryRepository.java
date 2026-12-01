@@ -23,4 +23,5 @@ public interface WaitlistEntryRepository
                     Long id,
                     String customerEmail
             );
+            long countByStatus(String status);
 }

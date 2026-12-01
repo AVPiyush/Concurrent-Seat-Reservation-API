@@ -26,4 +26,7 @@ public interface HoldRepository extends JpaRepository<Hold, UUID> {
         String status,
         Instant currentTime
     );
+    List<Hold> findAllByOrderByCreatedAtDesc();
+    long countByStatusAndExpiresAtAfter(
+        String status, Instant currentTime);
 }
