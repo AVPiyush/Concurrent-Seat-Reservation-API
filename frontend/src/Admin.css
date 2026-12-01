@@ -1,0 +1,80 @@
+
+.admin-app, .admin-login {
+  min-height: 100vh;
+  padding: 32px;
+  background: #100d1b;
+  color: #f5f1ff;
+  font-family: Arial, sans-serif;
+}
+.admin-header, .admin-header-actions, .admin-nav, .admin-inline,
+.admin-form-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.admin-header { justify-content: space-between; margin-bottom: 28px; }
+.admin-header h1 { margin: 4px 0; }
+.admin-eyebrow { color: #b69aff; letter-spacing: 2px; font-size: 12px; }
+.admin-nav { flex-wrap: wrap; margin-bottom: 24px; }
+.admin-app button, .admin-login button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #7652c8;
+  color: white;
+  cursor: pointer;
+}
+.admin-app button.active { background: #b69aff; color: #171020; }
+.admin-app button:disabled { opacity: .45; cursor: not-allowed; }
+.admin-app button.danger { background: #a83f59; }
+.admin-form, .admin-login-card {
+  display: grid;
+  gap: 12px;
+  max-width: 650px;
+  padding: 22px;
+  margin: 20px 0;
+  background: #1c1729;
+  border: 1px solid #39304d;
+  border-radius: 12px;
+}
+.admin-app input, .admin-app select, .admin-login input {
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #514568;
+  border-radius: 7px;
+  background: #120f1c;
+  color: white;
+}
+.admin-form-row > * { flex: 1; width: 100%; }
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+.admin-stats article {
+  padding: 22px;
+  background: #1c1729;
+  border: 1px solid #39304d;
+  border-radius: 12px;
+}
+.admin-stats strong { display: block; font-size: 30px; margin-bottom: 8px; }
+.admin-stats span { color: #b8adc9; text-transform: capitalize; }
+.admin-table-wrap { overflow-x: auto; margin-top: 18px; }
+.admin-app table { width: 100%; border-collapse: collapse; min-width: 650px; }
+.admin-app th, .admin-app td {
+  text-align: left;
+  padding: 13px;
+  border-bottom: 1px solid #39304d;
+}
+.admin-app th { color: #b69aff; }
+.admin-success { color: #7ee0a2; }
+.admin-error { color: #ff899b; }
+.admin-loading { color: #b69aff; }
+.admin-login { display: grid; place-items: center; }
+.admin-login-card { width: min(100%, 420px); }
+.admin-back { position: absolute; top: 24px; left: 24px; }
+@media (max-width: 600px) {
+  .admin-app { padding: 18px; }
+  .admin-header { align-items: flex-start; flex-direction: column; }
+  .admin-form-row { flex-direction: column; align-items: stretch; }
+}

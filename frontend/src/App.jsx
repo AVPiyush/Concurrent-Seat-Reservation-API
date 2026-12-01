@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
-
+import Admin from "./Admin";
 const API = import.meta.env.VITE_API_BASE_URL;
 
 async function api(path, options = {}) {
@@ -33,6 +33,7 @@ function App() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [view, setView] = useState("customer");
   const [waitlistLoaded, setWaitlistLoaded] = useState(false);
 
   const eventId = 1;
@@ -231,12 +232,20 @@ function App() {
 
   const minutes = String(Math.floor(secondsLeft / 60)).padStart(2, "0");
   const seconds = String(secondsLeft % 60).padStart(2, "0");
-
+  if (view === "admin") {
+    return <Admin onBack={() => setView("customer")} />;
+  }
   return (
     <main className="app">
       <header className="topbar">
         <div className="brand">TICKET<span>FLOW</span></div>
         <div className="live"><span /> LIVE SEAT AVAILABILITY</div>
+        <button
+          className="refresh-btn"
+          onClick={() => setView("admin")}
+        >
+          Admin Portal
+        </button>
       </header>
 
       <section className="hero">
