@@ -1,0 +1,2 @@
+ALTER TABLE holds
+ADD COLUMN cancelled_at TIMESTAMPTZ;

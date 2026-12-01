@@ -31,6 +31,16 @@ public class Hold {
     @Column(name = "updated_at", insertable = false)
     private Instant updatedAt;
 
+    @Column(name = "cancelled_at")
+    private Instant cancelledAt;
+    
+    public Instant getCancelledAt() {
+        return cancelledAt;
+    }
+
+    public void setCancelledAt(Instant cancelledAt) {
+        this.cancelledAt = cancelledAt;
+    }
     protected Hold() {
     }
 

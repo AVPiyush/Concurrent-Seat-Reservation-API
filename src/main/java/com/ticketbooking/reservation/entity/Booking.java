@@ -40,6 +40,7 @@ public class Booking {
         this.hold = hold;
         this.seat = seat;
         this.customerEmail = customerEmail;
+        this.status = "CONFIRMED";
     }
 
     public UUID getId() {

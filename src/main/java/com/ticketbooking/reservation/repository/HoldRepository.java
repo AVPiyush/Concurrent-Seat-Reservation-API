@@ -6,6 +6,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.Instant;
 import java.util.Optional;
+import java.util.List;
 import java.util.UUID;
 
 public interface HoldRepository extends JpaRepository<Hold, UUID> {
@@ -19,5 +20,10 @@ public interface HoldRepository extends JpaRepository<Hold, UUID> {
     Optional<Hold> findBySeat_IdAndStatus(
             Long seatId,
             String status
+    );
+    Optional<Hold> findByIdAndCustomerEmail(UUID id, String customerEmail);
+    List<Hold> findByStatusAndExpiresAtLessThanEqual(
+        String status,
+        Instant currentTime
     );
 }
