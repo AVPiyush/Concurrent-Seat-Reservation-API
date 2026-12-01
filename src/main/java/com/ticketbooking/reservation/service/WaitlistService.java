@@ -70,7 +70,7 @@ public class WaitlistService {
 
         WaitlistEntry entry = new WaitlistEntry(seat, customerEmail);
 
-        WaitlistEntry savedEntry = waitlistRepository.save(entry);
+        WaitlistEntry savedEntry = waitlistRepository.saveAndFlush(entry);
 
         return toResponse(savedEntry);
     }
