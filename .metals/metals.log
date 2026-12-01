@@ -1910,3 +1910,28 @@ WARNING: Unmatched cancel notification for request id 2681
 2026.12.01 19:07:59 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
 2026.12.01 19:08:00 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/BookingService.java. Output:
 
+2026.12.01 19:08:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.01 19:08:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.01 19:11:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:14 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java
+2026.12.01 19:11:14 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/ConcurrentHoldIntegrationTest.java. Output:
+
+2026.12.01 19:11:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:18 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java
+2026.12.01 19:11:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:19 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/ConcurrentHoldIntegrationTest.java. Output:
+
+2026.12.01 19:11:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+Dec 01, 2026 7:11:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2902
+2026.12.01 19:11:40 INFO  no build target found for c:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
+2026.12.01 19:11:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\test\java\com\ticketbooking\reservation\ConcurrentHoldIntegrationTest.java. Using fallback presentation compiler.
