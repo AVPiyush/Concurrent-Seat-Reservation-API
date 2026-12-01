@@ -1229,3 +1229,211 @@ WARNING: Unmatched cancel notification for request id 1557
 2026.12.01 17:48:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldExpiryScheduler.java. Using fallback presentation compiler.
 2026.12.01 17:48:06 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/HoldExpiryScheduler.java. Output:
 
+2026.12.01 17:54:03 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldExpiryScheduler.java. Using fallback presentation compiler.
+2026.12.01 17:54:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:14 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java
+2026.12.01 17:54:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:15 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/dto/JoinWaitlistRequest.java. Output:
+
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:17 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java
+2026.12.01 17:54:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.01 17:54:16 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/dto/JoinWaitlistRequest.java. Output:
+
+2026.12.01 17:54:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:38 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:39 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java
+2026.12.01 17:54:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.01 17:54:40 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/dto/WaitlistResponse.java. Output:
+
+2026.12.01 17:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:54:54 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:54:58 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:54:58 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:05 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:55:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:06 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/repository/WaitlistEntryRepository.java. Output:
+
+2026.12.01 17:55:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:08 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:55:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:08 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/repository/WaitlistEntryRepository.java. Output:
+
+2026.12.01 17:55:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:13 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:55:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:13 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:13 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/repository/WaitlistEntryRepository.java. Output:
+
+2026.12.01 17:55:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:23 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:55:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:23 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/repository/WaitlistEntryRepository.java. Output:
+
+2026.12.01 17:55:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:27 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:33 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:35 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:35 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java
+2026.12.01 17:55:35 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\WaitlistEntryRepository.java. Using fallback presentation compiler.
+2026.12.01 17:55:35 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/repository/WaitlistEntryRepository.java. Output:
+
+2026.12.01 17:56:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:07 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java
+2026.12.01 17:56:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:07 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/WaitlistService.java. Output:
+
+2026.12.01 17:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:09 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java
+2026.12.01 17:56:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:09 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/WaitlistService.java. Output:
+
+2026.12.01 17:56:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:56:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:27 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:27 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:28 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java
+2026.12.01 17:56:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.01 17:56:29 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/controller/WaitlistController.java. Output:
+
+2026.12.01 17:57:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:57:58 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\WaitlistEntry.java. Using fallback presentation compiler.
+2026.12.01 17:58:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:36 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java
+2026.12.01 17:58:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:38 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:46 INFO  Created report: Optional[file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/WaitlistService.java]
+2026.12.01 17:58:46 INFO  empty definition using pc, found symbol in pc: _empty_/WaitlistEntry# (full report at: "C:\7may25_cloudbkp\Venkat - Personal\reservation-api\.metals\.reports\metals-full\2026-12-01\r_empty-definition_17-58-46-758.md")
+2026.12.01 17:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:48 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:49 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java
+2026.12.01 17:58:49 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 17:58:49 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/service/WaitlistService.java. Output:
+
+2026.12.01 17:59:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.01 18:03:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:52 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java
+2026.12.01 18:03:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:53 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/dto/ApiErrorResponse.java. Output:
+
+2026.12.01 18:03:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:54 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java
+2026.12.01 18:03:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.01 18:03:54 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/dto/ApiErrorResponse.java. Output:
+
+2026.12.01 18:04:38 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:40 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java
+2026.12.01 18:04:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:40 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/exception/GlobalExceptionHandler.java. Output:
+
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:42 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java
+2026.12.01 18:04:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\exception\GlobalExceptionHandler.java. Using fallback presentation compiler.
+2026.12.01 18:04:43 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/exception/GlobalExceptionHandler.java. Output:
+
