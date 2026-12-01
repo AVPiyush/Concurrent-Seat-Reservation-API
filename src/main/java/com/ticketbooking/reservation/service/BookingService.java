@@ -6,6 +6,7 @@ import com.ticketbooking.reservation.entity.Booking;
 import com.ticketbooking.reservation.repository.BookingRepository;
 import com.ticketbooking.reservation.repository.HoldRepository;
 import com.ticketbooking.reservation.repository.SeatRepository;
+import jakarta.persistence.EntityManager;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
@@ -21,15 +22,18 @@ public class BookingService {
     private final HoldRepository holdRepository;
     private final SeatRepository seatRepository;
     private final BookingRepository bookingRepository;
+    private final EntityManager entityManager;
 
     public BookingService(
             HoldRepository holdRepository,
             SeatRepository seatRepository,
-            BookingRepository bookingRepository
+            BookingRepository bookingRepository,
+            EntityManager entityManager
     ) {
         this.holdRepository = holdRepository;
         this.seatRepository = seatRepository;
         this.bookingRepository = bookingRepository;
+        this.entityManager = entityManager;
     }
 
     @Transactional
@@ -54,12 +58,7 @@ public class BookingService {
                 ));
 
         // 3. Refresh the hold after obtaining the lock.
-        hold = holdRepository
-                .findByIdAndCustomerEmail(holdId, customerEmail)
-                .orElseThrow(() -> new ResponseStatusException(
-                        HttpStatus.NOT_FOUND,
-                        "Hold not found"
-                ));
+        entityManager.refresh(hold);
 
         // 4. Check hold status.
         if (!"ACTIVE".equals(hold.getStatus())) {
@@ -73,7 +72,7 @@ public class BookingService {
         Instant now = Instant.now();
 
         if (!hold.getExpiresAt().isAfter(now)) {
-            hold.setStatus("EXPIRED");
+            //hold.setStatus("EXPIRED");
 
             throw new ResponseStatusException(
                     HttpStatus.CONFLICT,
@@ -96,7 +95,8 @@ public class BookingService {
             hold.getCustomerEmail()
         );
 
-        Booking savedBooking = bookingRepository.save(booking);
+        Booking savedBooking = bookingRepository.saveAndFlush(booking);
+        entityManager.refresh(savedBooking);
 
         // 8. Mark hold as confirmed.
         hold.setStatus("CONFIRMED");
@@ -106,7 +106,7 @@ public class BookingService {
                 hold.getId(),
                 hold.getSeat().getId(),
                 savedBooking.getStatus(),
-                Instant.now()
+                savedBooking.getBookedAt()
         );
     }
 }

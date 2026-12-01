@@ -3,6 +3,7 @@ package com.ticketbooking.reservation.service;
 import com.ticketbooking.reservation.entity.Hold;
 import com.ticketbooking.reservation.repository.HoldRepository;
 import com.ticketbooking.reservation.repository.SeatRepository;
+import jakarta.persistence.EntityManager;
 
 import java.time.Instant;
 import java.util.List;
@@ -15,12 +16,16 @@ public class HoldExpiryService {
 
     private final HoldRepository holdRepository;
     private final SeatRepository seatRepository;
+    private final EntityManager entityManager;
 
     public HoldExpiryService(
             HoldRepository holdRepository,
-            SeatRepository seatRepository) {
+            SeatRepository seatRepository,
+            EntityManager entityManager
+    ) {
         this.holdRepository = holdRepository;
         this.seatRepository = seatRepository;
+        this.entityManager = entityManager;
     }
 
     @Transactional
@@ -34,15 +39,19 @@ public class HoldExpiryService {
         int expiredCount = 0;
 
         for (Hold hold : expiredHolds) {
-            // Acquire the same seat lock used by hold creation and confirmation.
-            seatRepository.findByIdForUpdate(hold.getSeat().getId())
-                    .orElse(null);
 
-            // Recheck after acquiring the lock.
+            seatRepository.findByIdForUpdate(hold.getSeat().getId())
+                    .orElseThrow(() -> new IllegalStateException(
+                            "Seat referenced by hold was not found"
+                    ));
+
+            // Reload current database state after acquiring the seat lock.
+            entityManager.refresh(hold);
+
             if ("ACTIVE".equals(hold.getStatus())
                     && !hold.getExpiresAt().isAfter(now)) {
+
                 hold.setStatus("EXPIRED");
-                holdRepository.save(hold);
                 expiredCount++;
             }
         }

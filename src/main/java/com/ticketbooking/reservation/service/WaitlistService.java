@@ -7,6 +7,7 @@ import com.ticketbooking.reservation.repository.BookingRepository;
 import com.ticketbooking.reservation.repository.HoldRepository;
 import com.ticketbooking.reservation.repository.SeatRepository;
 import com.ticketbooking.reservation.repository.WaitlistEntryRepository;
+import jakarta.persistence.EntityManager;
 
 import java.time.Instant;
 import java.util.List;
@@ -23,16 +24,20 @@ public class WaitlistService {
     private final HoldRepository holdRepository;
     private final BookingRepository bookingRepository;
     private final WaitlistEntryRepository waitlistRepository;
+    private final EntityManager entityManager;
 
     public WaitlistService(
             SeatRepository seatRepository,
             HoldRepository holdRepository,
             BookingRepository bookingRepository,
-            WaitlistEntryRepository waitlistRepository) {
+            WaitlistEntryRepository waitlistRepository,
+            EntityManager entityManager
+    ) {
         this.seatRepository = seatRepository;
         this.holdRepository = holdRepository;
         this.bookingRepository = bookingRepository;
         this.waitlistRepository = waitlistRepository;
+        this.entityManager = entityManager;
     }
 
     @Transactional
@@ -94,13 +99,22 @@ public class WaitlistService {
                 .orElseThrow(() -> new ResponseStatusException(
                         HttpStatus.NOT_FOUND, "Waitlist entry not found"));
 
+        // Lock the seat before changing the waitlist entry.
+        seatRepository.findByIdForUpdate(entry.getSeat().getId())
+                .orElseThrow(() -> new IllegalStateException(
+                        "Seat referenced by waitlist entry was not found"
+                ));
+
+        // Ensure we check the latest entry state after acquiring the lock.
+        entityManager.refresh(entry);
+
         if (!"WAITING".equals(entry.getStatus())) {
             throw new ResponseStatusException(
-                    HttpStatus.CONFLICT, "Waitlist entry is no longer active");
+                    HttpStatus.CONFLICT,
+                    "Waitlist entry is no longer active");
         }
 
         entry.setStatus("CANCELLED");
-        waitlistRepository.save(entry);
     }
 
     private WaitlistResponse toResponse(WaitlistEntry entry) {
