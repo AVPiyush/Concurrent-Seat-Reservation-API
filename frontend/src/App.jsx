@@ -22,6 +22,53 @@ async function api(path, options = {}) {
   return data;
 }
 
+/* ---------- Presentational helpers (no logic) ---------- */
+
+function LogoMark() {
+  return (
+    <svg className="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+      <defs>
+        <linearGradient id="tf-logo" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stopColor="#ff3d81" />
+          <stop offset="1" stopColor="#ffb02e" />
+        </linearGradient>
+      </defs>
+      <path
+        d="M4 9a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3v3.2a3.8 3.8 0 0 0 0 7.6V23a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-3.2a3.8 3.8 0 0 0 0-7.6V9z"
+        fill="url(#tf-logo)"
+      />
+      <path
+        d="M17.5 9v14"
+        stroke="#1a0b2e"
+        strokeWidth="1.8"
+        strokeDasharray="2.2 2.4"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
+function TicketIcon() {
+  return (
+    <svg className="ticket-svg" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+      <path
+        d="M6 14a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v5a5 5 0 0 0 0 10v5a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4v-5a5 5 0 0 0 0-10v-5z"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M28 12v24"
+        stroke="currentColor"
+        strokeWidth="2.2"
+        strokeDasharray="3 4"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 function App() {
   const [seats, setSeats] = useState([]);
   const [selectedSeat, setSelectedSeat] = useState(null);
@@ -36,7 +83,7 @@ function App() {
   const [view, setView] = useState("customer");
   const [waitlistLoaded, setWaitlistLoaded] = useState(false);
 
-  const eventId = 1;
+  const eventId = 7;
 
   async function loadSeats() {
     try {
@@ -238,10 +285,17 @@ function App() {
   return (
     <main className="app">
       <header className="topbar">
-        <div className="brand">TICKET<span>FLOW</span></div>
-        <div className="live"><span /> LIVE SEAT AVAILABILITY</div>
+        <div className="brand">
+          <LogoMark />
+          <span className="brand-text">
+            Ticket<span>Flow</span>
+          </span>
+        </div>
+        <div className="live">
+          <span /> Live seat availability
+        </div>
         <button
-          className="refresh-btn"
+          className="refresh-btn admin-link"
           onClick={() => setView("admin")}
         >
           Admin Portal
@@ -249,23 +303,25 @@ function App() {
       </header>
 
       <section className="hero">
-        <p className="eyebrow">ONE NIGHT. ONE STAGE.</p>
-        <h1>Spring Music <span>Festival</span></h1>
-        <p className="subtitle">
-          Experience an unforgettable night of live music.
-        </p>
+        <div className="hero-copy">
+          <p className="eyebrow">One night. One stage.</p>
+          <h1>Spring Music <span>Festival</span></h1>
+          <p className="subtitle">
+            Experience an unforgettable night of live music.
+          </p>
+        </div>
 
         <div className="event-details">
-          <div><small>DATE</small><strong>15 JAN 2027</strong></div>
-          <div><small>VENUE</small><strong>Chennai Convention Centre</strong></div>
-          <div><small>LOCATION</small><strong>Chennai, India</strong></div>
+          <div><small>Date</small><strong>15 Jan 2027</strong></div>
+          <div><small>Venue</small><strong>Chennai Convention Centre</strong></div>
+          <div><small>Location</small><strong>Chennai, India</strong></div>
         </div>
       </section>
 
       <section className="content">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">CHOOSE YOUR SPOT</p>
+            <p className="eyebrow">Choose your spot</p>
             <h2>Select your seat</h2>
           </div>
           <button className="refresh-btn" onClick={loadSeats}>↻ Refresh</button>
@@ -279,50 +335,57 @@ function App() {
         </div>
 
         <div className="seat-layout">
-          <div className="stage">✦ STAGE ✦</div>
+          <div className="stage"><span>Stage</span></div>
 
           {["A", "B"].map((row) => (
             <div className="seat-row" key={row}>
               <span className="row-label">{row}</span>
-              {seats
-                .filter((seat) => seat.rowLabel === row)
-                .map((seat) => {
-                  const isSelected = selectedSeat?.seatId === seat.seatId;
-                  const status = isSelected ? "selected" : seat.status.toLowerCase();
+              <div className="seat-row-seats">
+                {seats
+                  .filter((seat) => seat.rowLabel === row)
+                  .map((seat) => {
+                    const isSelected = selectedSeat?.seatId === seat.seatId;
+                    const status = isSelected ? "selected" : seat.status.toLowerCase();
 
-                  return (
-                    <button
-                      key={seat.seatId}
-                      className={`seat ${status}`}
-                      disabled={Boolean(hold || booking)}
-                      onClick={() => chooseSeat(seat)}
-                      title={`${seat.seatLabel} - ${seat.status}`}
-                    >
-                      {seat.seatNumber}
-                    </button>
-                  );
-                })}
+                    return (
+                      <button
+                        key={seat.seatId}
+                        className={`seat ${status}`}
+                        disabled={Boolean(hold || booking)}
+                        onClick={() => chooseSeat(seat)}
+                        title={`${seat.seatLabel} - ${seat.status}`}
+                        aria-label={`Seat ${seat.seatLabel}, ${seat.status.toLowerCase()}`}
+                        aria-pressed={isSelected}
+                      >
+                        {seat.seatNumber}
+                      </button>
+                    );
+                  })}
+              </div>
             </div>
           ))}
         </div>
 
         <div className="reservation-grid">
           <section className="panel">
-            <p className="eyebrow">YOUR RESERVATION</p>
+            <p className="eyebrow">Your reservation</p>
             <h2>Book your seat</h2>
 
-            <label htmlFor="email">Email address</label>
-            <input
-              id="email"
-              type="email"
-              placeholder="you@example.com"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-            />
+            <div className="field">
+              <label htmlFor="email">Email address</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+            </div>
 
             {selectedSeat && (
               <div className="selected-info">
-                Selected seat <strong>{selectedSeat.seatLabel}</strong>
+                <span>Selected seat</span>
+                <strong>{selectedSeat.seatLabel}</strong>
               </div>
             )}
 
@@ -343,15 +406,15 @@ function App() {
           </section>
 
           <section className="panel status-panel">
-            <p className="eyebrow">RESERVATION STATUS</p>
+            <p className="eyebrow">Reservation status</p>
             <h2>Your ticket</h2>
 
             {hold && (
               <>
-                <div className="status-tag">SEAT ON HOLD</div>
+                <div className="status-tag">Seat on hold</div>
                 <div className="countdown">{minutes}:{seconds}</div>
                 <p className="hint">Time remaining to confirm your booking</p>
-                <p>Hold ID: <code>{hold.holdId}</code></p>
+                <p className="id-line">Hold ID: <code>{hold.holdId}</code></p>
                 {secondsLeft > 0 ? (
                   <button className="primary-btn" onClick={confirmBooking} disabled={loading}>
                     Confirm booking
@@ -367,8 +430,8 @@ function App() {
 
             {booking && (
               <>
-                <div className="status-tag success">BOOKING CONFIRMED</div>
-                <p>Booking ID:</p>
+                <div className="status-tag success">Booking confirmed</div>
+                <p className="id-line">Booking ID:</p>
                 <code>{booking.bookingId}</code>
                 <button className="secondary-btn danger" onClick={cancelBooking} disabled={loading}>
                   Cancel booking
@@ -378,7 +441,7 @@ function App() {
 
             {!hold && !booking && (
               <div className="empty-state">
-                <div className="ticket-icon">♧</div>
+                <div className="ticket-icon"><TicketIcon /></div>
                 <p>Your reservation details will appear here.</p>
               </div>
             )}
@@ -387,7 +450,7 @@ function App() {
 
         <section className="panel waitlist-panel">
           <div>
-            <p className="eyebrow">DON'T MISS OUT</p>
+            <p className="eyebrow">Don't miss out</p>
             <h2>Join the waitlist</h2>
             <p className="hint">
               Select a held or booked seat to view or join its waitlist.
@@ -417,52 +480,52 @@ function App() {
           </div>
 
           {waitlistLoaded && (
-          <div className="waitlist-list">
-            {waitlist.length === 0 ? (
-              <p className="hint">
-                No one is currently on this seat's waitlist.
-              </p>
-            ) : (
-              waitlist.map((entry) => (
-                <div key={entry.waitlistEntryId} className="waitlist-entry">
-                  <span>{entry.customerEmail}</span>
-                  <strong>{entry.status}</strong>
+            <div className="waitlist-list">
+              {waitlist.length === 0 ? (
+                <p className="hint">
+                  No one is currently on this seat's waitlist.
+                </p>
+              ) : (
+                waitlist.map((entry) => (
+                  <div key={entry.waitlistEntryId} className="waitlist-entry">
+                    <span>{entry.customerEmail}</span>
+                    <strong>{entry.status}</strong>
 
-                  {entry.customerEmail.toLowerCase() === email.trim().toLowerCase() &&
-                    entry.status === "WAITING" && (
-                      <button
-                        className="secondary-btn"
-                        onClick={async () => {
-                          clearMessages();
+                    {entry.customerEmail.toLowerCase() === email.trim().toLowerCase() &&
+                      entry.status === "WAITING" && (
+                        <button
+                          className="secondary-btn"
+                          onClick={async () => {
+                            clearMessages();
 
-                          try {
-                            await api(
-                              `/seats/${selectedSeat.seatId}/waitlist/${entry.waitlistEntryId}?customerEmail=${encodeURIComponent(email.trim())}`,
-                              { method: "DELETE" }
-                            );
+                            try {
+                              await api(
+                                `/seats/${selectedSeat.seatId}/waitlist/${entry.waitlistEntryId}?customerEmail=${encodeURIComponent(email.trim())}`,
+                                { method: "DELETE" }
+                              );
 
-                            setMessage("You left the waitlist.");
-                            await loadWaitlist(selectedSeat.seatId);
-                          } catch (err) {
-                            setError(err.message);
-                          }
-                        }}
-                      >
-                        Leave
-                      </button>
-                    )}
-                </div>
-              ))
-            )}
-          </div>
-        )}
+                              setMessage("You left the waitlist.");
+                              await loadWaitlist(selectedSeat.seatId);
+                            } catch (err) {
+                              setError(err.message);
+                            }
+                          }}
+                        >
+                          Leave
+                        </button>
+                      )}
+                  </div>
+                ))
+              )}
+            </div>
+          )}
         </section>
 
-        {message && <div className="notice success-notice">{message}</div>}
-        {error && <div className="notice error-notice">{error}</div>}
+        {message && <div className="notice success-notice" role="status">{message}</div>}
+        {error && <div className="notice error-notice" role="alert">{error}</div>}
       </section>
 
-      <footer>BUILT WITH SPRING BOOT · POSTGRESQL · REACT</footer>
+      <footer>Built with Spring Boot · PostgreSQL · React</footer>
     </main>
   );
 }

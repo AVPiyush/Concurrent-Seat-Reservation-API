@@ -2888,3 +2888,428 @@ WARNING: Unmatched cancel notification for request id 4184
 2026.12.02 02:30:03 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminDashboardController.java. Using fallback presentation compiler.
 2026.12.02 02:30:03 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/controller/admin/AdminDashboardController.java. Output:
 
+2026.12.02 03:01:46 INFO  Shutting down server
+2026.12.02 03:01:46 INFO  Memory monitor stopped
+2026.12.02 03:01:46 INFO  shutting down Metals
+2026.12.02 03:01:46 INFO  Exiting server
+2026.12.02 12:54:31 INFO  Started: Metals version 1.6.9 in folders 'C:\7may25_cloudbkp\Venkat - Personal\reservation-api' for client Visual Studio Code 1.148.0.
+2026.12.02 12:54:31 INFO  Memory monitor started
+2026.12.02 12:54:34 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.02 12:54:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\config\SecurityConfig.java. Using fallback presentation compiler.
+2026.12.02 12:54:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\config\SecurityConfig.java. Using fallback presentation compiler.
+2026.12.02 12:54:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\config\SecurityConfig.java. Using fallback presentation compiler.
+2026.12.02 12:54:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\config\SecurityConfig.java. Using fallback presentation compiler.
+2026.12.02 12:54:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminBookingController.java. Using fallback presentation compiler.
+2026.12.02 12:54:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminBookingController.java. Using fallback presentation compiler.
+Dec 02, 2026 12:54:52 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+2026.12.02 12:54:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminBookingController.java. Using fallback presentation compiler.
+2026.12.02 12:54:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminBookingController.java. Using fallback presentation compiler.
+2026.12.02 12:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminDashboardController.java. Using fallback presentation compiler.
+2026.12.02 12:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminDashboardController.java. Using fallback presentation compiler.
+2026.12.02 12:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminDashboardController.java. Using fallback presentation compiler.
+2026.12.02 12:54:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\admin\AdminDashboardController.java. Using fallback presentation compiler.
+2026.12.02 12:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.Dec 02, 2026 12:55:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+
+2026.12.02 12:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+Dec 02, 2026 12:55:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 40
+2026.12.02 12:55:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:36 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\SeatController.java. Using fallback presentation compiler.
+2026.12.02 12:55:38 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.02 12:55:38 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\WaitlistController.java. Using fallback presentation compiler.
+2026.12.02 12:55:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:55:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:55:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+Dec 02, 2026 12:55:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 56
+2026.12.02 12:55:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:55:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\IdempotencyRecord.java. Using fallback presentation compiler.
+2026.12.02 12:56:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:20 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java
+2026.12.02 12:56:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+Dec 02, 2026 12:56:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 84
+2026.12.02 12:56:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\WaitlistResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldCancellationResponse.java. Using fallback presentation compiler.
+Dec 02, 2026 12:56:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 88
+2026.12.02 12:56:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldCancellationResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldCancellationResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:22 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldCancellationResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:27 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldCancellationResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:30 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\HoldResponse.java. Using fallback presentation compiler.
+2026.12.02 12:56:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.02 12:56:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.02 12:56:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.02 12:56:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.02 12:56:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\JoinWaitlistRequest.java. Using fallback presentation compiler.
+2026.12.02 12:58:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\BookingRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\BookingRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\BookingRepository.java. Using fallback presentation compiler.
+Dec 02, 2026 12:58:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 119
+2026.12.02 12:58:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\BookingRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.02 12:58:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminDashboardService.java. Using fallback presentation compiler.
+2026.12.02 12:58:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminDashboardService.java. Using fallback presentation compiler.
+2026.12.02 12:58:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminDashboardService.java. Using fallback presentation compiler.
+2026.12.02 12:58:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminDashboardService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:58:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 136
+2026.12.02 12:58:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+2026.12.02 12:58:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+2026.12.02 12:58:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:58:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 147
+2026.12.02 12:58:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+2026.12.02 12:58:33 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+2026.12.02 12:58:35 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminHoldService.java. Using fallback presentation compiler.
+2026.12.02 12:58:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:58:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:58:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:58:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 160
+2026.12.02 12:58:41 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:58:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:58:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:59:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 203
+2026.12.02 12:59:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:11 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:12 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.02 12:59:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:59:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 216
+2026.12.02 12:59:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.02 12:59:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+Dec 02, 2026 12:59:25 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 219
+2026.12.02 12:59:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.02 12:59:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\WaitlistService.java. Using fallback presentation compiler.
+2026.12.02 12:59:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ReservationApiApplication.java. Using fallback presentation compiler.
+2026.12.02 12:59:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ReservationApiApplication.java. Using fallback presentation compiler.
+2026.12.02 12:59:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ReservationApiApplication.java. Using fallback presentation compiler.
+2026.12.02 12:59:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\ReservationApiApplication.java. Using fallback presentation compiler.
+2026.12.02 13:13:03 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\IdempotencyRecord.java
+2026.12.02 13:13:03 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\IdempotencyRecord.java. Using fallback presentation compiler.
+2026.12.02 13:13:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+2026.12.02 13:13:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+Dec 02, 2026 1:13:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 259
+2026.12.02 13:13:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+2026.12.02 15:53:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+2026.12.02 15:54:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+Dec 02, 2026 3:54:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 268
+2026.12.02 15:54:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+2026.12.02 15:54:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Seat.java. Using fallback presentation compiler.
+2026.12.02 15:55:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:55:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:55:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+Dec 02, 2026 3:55:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 294
+2026.12.02 15:55:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:55:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+Dec 02, 2026 3:55:08 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 302
+2026.12.02 15:55:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:55:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:55:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:55:56 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:07 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:08 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:10 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:56:49 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.02 15:57:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:57:02 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java
+2026.12.02 15:57:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:57:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.02 15:57:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingCancellationController.java. Using fallback presentation compiler.
+2026.12.03 01:18:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.03 01:18:18 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java
+2026.12.03 01:18:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+Dec 03, 2026 1:18:18 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 364
+2026.12.03 01:18:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.03 01:18:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\BookingController.java. Using fallback presentation compiler.
+2026.12.03 01:18:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\HoldCancellationController.java. Using fallback presentation compiler.
+2026.12.03 01:18:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\HoldCancellationController.java. Using fallback presentation compiler.
+2026.12.03 01:18:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\HoldCancellationController.java. Using fallback presentation compiler.
+Dec 03, 2026 1:18:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 374
+2026.12.03 01:18:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\controller\HoldCancellationController.java. Using fallback presentation compiler.
+2026.12.03 01:18:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.03 01:18:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.03 01:18:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.03 01:18:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\dto\ApiErrorResponse.java. Using fallback presentation compiler.
+2026.12.03 01:18:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:29 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java
+2026.12.03 01:18:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:30 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:29 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:33 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:35 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:35 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:43 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingCancellationService.java. Using fallback presentation compiler.
+2026.12.03 01:18:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.03 01:18:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.03 01:18:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.03 01:19:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 00:56:33 INFO  Shutting down server
+2026.12.04 00:56:33 INFO  Memory monitor stopped
+2026.12.04 00:56:33 INFO  shutting down Metals
+2026.12.04 00:56:33 INFO  Exiting server
+2026.12.04 01:43:16 INFO  Started: Metals version 1.6.9 in folders 'C:\7may25_cloudbkp\Venkat - Personal\reservation-api' for client Visual Studio Code 1.149.0.
+2026.12.04 01:43:16 INFO  Memory monitor started
+2026.12.04 01:43:19 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.04 01:43:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:42 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:42 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:45 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:46 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 04, 2026 1:43:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 13
+2026.12.04 01:43:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:47 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:47 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:48 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 04, 2026 1:43:50 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:51 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java
+2026.12.04 01:43:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:52 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.12.04 01:43:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:53 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 04, 2026 1:43:53 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 25
+Dec 04, 2026 1:43:53 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+Dec 04, 2026 1:43:53 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:53 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.04 01:43:53 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:54 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+2026.12.04 01:43:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:56 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:43:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+Dec 04, 2026 1:43:58 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 43
+2026.12.04 01:44:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:44:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:44:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:44:45 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:45:49 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:46:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:46:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:46:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:46:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:46:34 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:50:49 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:52:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 01:53:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:53:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:53:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:53:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:53:47 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:53:48 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:00 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:55:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:57:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 01:57:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:00:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:07:33 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java
+2026.12.04 02:07:33 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:07:37 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:07:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:07:39 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\HoldRepository.java. Using fallback presentation compiler.
+2026.12.04 02:08:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\HoldRepository.java. Using fallback presentation compiler.
+2026.12.04 02:08:09 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\HoldRepository.java. Using fallback presentation compiler.
+2026.12.04 02:08:19 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java
+2026.12.04 02:08:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:31 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:40 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:08:44 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:33 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:09:54 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java
+2026.12.04 02:09:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:09:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:09:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:09:54 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\SeatRepository.java. Using fallback presentation compiler.
+2026.12.04 02:09:57 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java
+2026.12.04 02:09:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:09:59 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:22:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 02:22:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 02:22:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 02:23:52 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java
+2026.12.04 02:23:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:23:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 02:23:52 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\BookingService.java. Using fallback presentation compiler.
+2026.12.04 03:08:45 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java
+2026.12.04 03:08:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 03:08:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 03:08:46 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 03:08:51 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\HoldService.java. Using fallback presentation compiler.
+2026.12.04 03:11:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:11:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:11:32 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:11:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:11:57 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:11:59 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:01 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:05 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/entity/Event.java. Output:
+
+2026.12.04 03:12:04 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:05 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:06 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java
+2026.12.04 03:12:06 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:06 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/entity/Event.java. Output:
+
+2026.12.04 03:12:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:14 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:16 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:17 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:18 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:20 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java
+2026.12.04 03:12:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:20 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/entity/Event.java. Output:
+
+2026.12.04 03:12:19 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:23 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+Dec 04, 2026 3:12:24 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 579
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:25 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:24 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:26 WARN  no build target for: C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java
+2026.12.04 03:12:26 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\entity\Event.java. Using fallback presentation compiler.
+2026.12.04 03:12:26 WARN  Running javac-semanticdb failed for file:///C:/7may25_cloudbkp/Venkat%20-%20Personal/reservation-api/src/main/java/com/ticketbooking/reservation/entity/Event.java. Output:
+
+2026.12.04 03:13:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminEventService.java. Using fallback presentation compiler.
+Dec 04, 2026 3:13:02 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 606
+2026.12.04 03:13:02 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\service\admin\AdminEventService.java. Using fallback presentation compiler.
+2026.12.04 03:13:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+Dec 04, 2026 3:13:21 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 620
+2026.12.04 03:13:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.04 03:13:21 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.
+2026.12.04 03:13:20 INFO  no build target found for C:\7may25_cloudbkp\Venkat - Personal\reservation-api\src\main\java\com\ticketbooking\reservation\repository\EventRepository.java. Using fallback presentation compiler.

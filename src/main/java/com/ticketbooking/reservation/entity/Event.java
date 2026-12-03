@@ -28,7 +28,7 @@ public class Event {
     private Instant salesCloseAt;
 
     @Column(nullable = false, length = 20)
-    private String status = "DRAFT";
+    private String status = "ON_SALE";
 
     @Column(name = "created_at", nullable = false)
     private Instant createdAt;
@@ -47,7 +47,7 @@ public class Event {
         this.startsAt = startsAt;
         this.salesOpenAt = salesOpenAt;
         this.salesCloseAt = salesCloseAt;
-        this.status = "DRAFT";
+        this.status = "ON_SALE";
         this.createdAt = Instant.now();
     }
 
